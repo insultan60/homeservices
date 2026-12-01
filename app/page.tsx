@@ -60,7 +60,7 @@ export default function Home() {
       {/* Hero: full-bleed photo behind the see-through header */}
       <section>
         <div className="relative isolate overflow-hidden bg-navy-900 pt-[112px]">
-          <HeroVideo src="/videos/physio-hero.mp4" mobileSrc="/videos/physio-hero-mobile.mp4" poster="/images/home-session-poster.jpg" rate={0.85} />
+          <HeroVideo src="/videos/physio-hero.mp4" poster="/images/home-session-poster.jpg" rate={0.85} />
           <div className="absolute inset-0 -z-10 bg-navy-950/35" />
           <div className="absolute inset-0 -z-10 bg-linear-to-r from-navy-950/90 via-navy-950/65 to-brand/30" />
           <Container className="py-20 sm:py-28 lg:py-32">

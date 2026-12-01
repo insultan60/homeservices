@@ -35,7 +35,7 @@ export default function HeroVideo({
   return (
     <video
       ref={ref}
-      className="absolute inset-0 -z-20 size-full object-cover object-center"
+      className="absolute inset-0 -z-20 size-full object-cover object-[70%_center] sm:object-center"
       poster={`${base}${poster}`}
       autoPlay
       muted

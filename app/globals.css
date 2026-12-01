@@ -239,3 +239,14 @@ h4 {
   background: linear-gradient(transparent 62%, rgb(1 237 201 / 0.4) 62%) no-repeat;
   background-size: 100% 100%;
 }
+
+/* Never let anything widen the page sideways (e.g. side slide-ins before they reveal). */
+html {
+  overflow-x: clip;
+}
+@media (max-width: 1023px) {
+  [data-reveal="left"].reveal-pending,
+  [data-reveal="right"].reveal-pending {
+    transform: translateY(28px);
+  }
+}

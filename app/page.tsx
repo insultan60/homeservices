@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
+import HeroVideo from "./components/HeroVideo";
 import { children, faqs, find, getPage, lists, paras } from "@/lib/content";
 import { posts, fmtDate } from "@/lib/blogs";
 import { SERVICES, SITE, wa } from "@/lib/site";
@@ -19,7 +20,7 @@ import {
   WhatsAppButton,
   faqSchema,
 } from "./components/ui";
-import { ActivityIcon, ArrowRightIcon, CheckIcon, ClockIcon, ShieldIcon, UsersIcon, WalletIcon } from "./components/Icons";
+import { ArrowRightIcon, CheckIcon, ClockIcon, ShieldIcon, UsersIcon, WalletIcon } from "./components/Icons";
 
 const home = getPage("home");
 
@@ -51,18 +52,19 @@ export default function Home() {
       {/* Hero: full-bleed photo behind the see-through header */}
       <section>
         <div className="relative isolate overflow-hidden bg-navy-900 pt-[112px]">
-          <Image src="/images/physio-hero.jpg" alt="" fill priority sizes="100vw" className="animate-slow-zoom -z-20 object-cover object-[70%_center]" />
+          <HeroVideo src="/videos/physio-hero.mp4" mobileSrc="/videos/physio-hero-mobile.mp4" poster="/images/physio-hero.jpg" rate={0.85} />
           <div className="absolute inset-0 -z-10 bg-navy-950/35" />
           <div className="absolute inset-0 -z-10 bg-linear-to-r from-navy-950/90 via-navy-950/65 to-brand/30" />
-          <Container className="grid items-center gap-12 py-20 sm:py-24 lg:grid-cols-[1.25fr_0.75fr] lg:py-28">
+          <Container className="py-20 sm:py-28 lg:py-32">
             <div className="max-w-2xl">
               <div className="animate-rise">
                 <Eyebrow light>Physiotherapy in {SITE.cities}</Eyebrow>
               </div>
               <h1 style={{ "--d": "100ms" } as CSSProperties} className="animate-rise mt-6 text-4xl font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-6xl">
-                Heal faster with expert <span className="text-turq">physiotherapy</span> at home
+                Physiotherapy at Home in Rawalpindi &amp; Islamabad
               </h1>
-              <p style={{ "--d": "250ms" } as CSSProperties} className="animate-rise mt-5 max-w-xl text-lg leading-relaxed text-white/85">
+              <p style={{ "--d": "180ms" } as CSSProperties} className="animate-rise mt-5 font-heading text-lg font-bold uppercase tracking-wider text-turq">Move Better. Heal Faster. Live Pain Free.</p>
+              <p style={{ "--d": "250ms" } as CSSProperties} className="animate-rise mt-4 max-w-xl text-lg leading-relaxed text-white/85">
                 {intro[0]}
               </p>
               <div style={{ "--d": "400ms" } as CSSProperties} className="animate-rise mt-9 flex flex-wrap gap-3">
@@ -79,37 +81,6 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-            </div>
-
-            {/* Floating "next visit" card: unique to this site */}
-            <div style={{ "--d": "600ms" } as CSSProperties} className="animate-rise hidden lg:block">
-              <div className="animate-float rounded-3xl border border-white/15 bg-white/10 p-6 text-white shadow-2xl backdrop-blur-md">
-                <div className="flex items-center gap-3">
-                  <span className="grid size-12 place-items-center rounded-2xl bg-turq text-navy-950">
-                    <ActivityIcon className="size-6" />
-                  </span>
-                  <div>
-                    <p className="font-heading text-lg font-bold">Home visit</p>
-                    <p className="text-sm text-white/70">Physiotherapist on the way</p>
-                  </div>
-                </div>
-                <dl className="mt-6 grid grid-cols-2 gap-3 text-sm">
-                  {[
-                    ["Session", SITE.sessionLength],
-                    ["Fee", SITE.price],
-                    ["Available", "24/7"],
-                    ["Experience", `${SITE.years}+ years`],
-                  ].map(([k, v]) => (
-                    <div key={k} className="rounded-2xl bg-white/10 p-3">
-                      <dt className="text-white/60">{k}</dt>
-                      <dd className="mt-1 font-heading font-bold">{v}</dd>
-                    </div>
-                  ))}
-                </dl>
-                <a href={SITE.phoneHref} className="mt-5 flex items-center justify-center gap-2 rounded-full bg-white py-3 text-sm font-semibold text-navy-900 hover:bg-turq">
-                  Call {SITE.phone}
-                </a>
-              </div>
             </div>
           </Container>
           <FlowLine className="absolute inset-x-0 bottom-8 -z-10 h-20 w-full opacity-70" />

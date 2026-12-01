@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans, Sora } from "next/font/google";
+import { Inter, Montserrat } from "next/font/google";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import MobileBar from "./components/MobileBar";
@@ -8,8 +8,8 @@ import { JsonLd } from "./components/ui";
 import { SERVICES, SITE } from "@/lib/site";
 import "./globals.css";
 
-const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap" });
-const sora = Sora({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-sora", display: "swap" });
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const montserrat = Montserrat({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-montserrat", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -26,11 +26,10 @@ export const metadata: Metadata = {
     images: [{ url: "/images/physio-hero.jpg", width: 2000, height: 1334, alt: "Physiotherapist treating a patient" }],
   },
   twitter: { card: "summary_large_image" },
-  icons: { icon: "/logo.svg" },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#06263a",
+  themeColor: "#0b1b36",
 };
 
 const business = {
@@ -61,7 +60,7 @@ const business = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${jakarta.variable} ${sora.variable} antialiased`}>
+    <html lang="en" className={`${inter.variable} ${montserrat.variable} antialiased`}>
       <body className="flex min-h-screen flex-col font-sans">
         <a
           href="#main"

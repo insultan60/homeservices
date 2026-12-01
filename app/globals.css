@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Brand: Home Physio Pro logo blue, turquoise and deep navy. */
+/* Brand: Home Physio Pro logo blue, turquoise and deep navy (DRZ layout, our colours). */
 @theme {
   --color-navy-950: #031a29;
   --color-navy-900: #06263a;
@@ -13,12 +13,12 @@
   --color-brand-50: #e3f3fc;
   --color-sky: #01a6eb;
   --color-turq: #01edc9;
-  --color-turq-dark: #00bfa3;
+  --color-turq-dark: #00a88f;
   --color-turq-50: #e0fbf6;
   --color-wa: #1fa855;
 
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
 }
 
 html {
@@ -26,6 +26,7 @@ html {
 }
 
 body {
+  overflow-x: clip;
   background: #fff;
   color: var(--color-navy-900);
 }
@@ -235,6 +236,6 @@ h4 {
 
 /* Turquoise underline that sweeps in under highlighted words. */
 .mark-turq {
-  background: linear-gradient(transparent 62%, rgb(1 237 201 / 0.45) 62%) no-repeat;
+  background: linear-gradient(transparent 62%, rgb(1 237 201 / 0.4) 62%) no-repeat;
   background-size: 100% 100%;
 }

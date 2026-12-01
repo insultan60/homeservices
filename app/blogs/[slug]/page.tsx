@@ -30,7 +30,7 @@ export default async function PostPage({ params }: PageProps<"/blogs/[slug]">) {
     datePublished: p.date,
     image: `${SITE.url}${p.image}`,
     author: { "@type": "Organization", name: SITE.name },
-    publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: `${SITE.url}/logo.svg` } },
+    publisher: { "@type": "Organization", name: SITE.name, logo: { "@type": "ImageObject", url: `${SITE.url}/icon.svg` } },
   };
   return (
     <>

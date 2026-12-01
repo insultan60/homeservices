@@ -59,7 +59,7 @@ export function ButtonLink({
 }) {
   const styles = {
     brand: "bg-brand text-white hover:bg-brand-dark",
-    turq: "bg-turq text-navy-950 hover:bg-turq-dark",
+    turq: "bg-brand text-white hover:bg-brand hover:text-white-dark",
     navy: "bg-navy-900 text-white hover:bg-navy-800",
     outline: "border border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-white",
     "outline-light": "border border-white/60 text-white hover:bg-white hover:text-navy-900",
@@ -87,7 +87,7 @@ export function ButtonLink({
 }
 
 /** "Book on WhatsApp" button, the main way patients book. */
-export function WhatsAppButton({ text, label = "Book on WhatsApp", className = "" }: { text?: string; label?: string; className?: string }) {
+export function WhatsAppButton({ text, label = "Book a Session", className = "" }: { text?: string; label?: string; className?: string }) {
   return (
     <ButtonLink href={wa(text)} variant="wa" className={className}>
       <WhatsAppIcon className="size-5" />
@@ -231,7 +231,7 @@ export function CtaBand({
 }) {
   return (
     <section className="px-3 pb-3 sm:px-4 sm:pb-4">
-      <div className="relative overflow-hidden rounded-3xl bg-linear-to-br from-brand via-sky to-turq-dark">
+      <div className="relative overflow-hidden rounded-3xl bg-linear-to-br from-brand to-sky">
         <div className="pointer-events-none absolute -right-16 -top-16 size-80" aria-hidden="true">
           <span className="animate-ping-ring absolute inset-0 rounded-full border-2 border-white/30" />
           <span className="animate-ping-ring absolute inset-0 rounded-full border-2 border-white/20 [animation-delay:1.3s]" />
@@ -245,8 +245,8 @@ export function CtaBand({
           </div>
           <div className="flex flex-wrap gap-3">
             <ButtonLink href={wa()} variant="white">
-              <WhatsAppIcon className="size-5 text-wa" />
-              Book on WhatsApp
+              <WhatsAppIcon className="size-5 text-brand" />
+              Book a Session
             </ButtonLink>
             <ButtonLink href={SITE.phoneHref} variant="outline-light">
               <PhoneIcon className="size-4" />

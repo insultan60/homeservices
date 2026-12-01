@@ -151,7 +151,7 @@ export default function Header() {
             <div className="mt-6 grid gap-3">
               <a href={wa()} target="_blank" rel="noopener" className="flex items-center justify-center gap-2 rounded-full bg-wa px-5 py-3.5 text-center font-semibold text-white">
                 <WhatsAppIcon className="size-5" />
-                Book on WhatsApp
+                Book a Session
               </a>
               <a href={SITE.phoneHref} className="rounded-full border border-navy-900 px-5 py-3.5 text-center font-semibold text-navy-900">
                 Call {SITE.phone}

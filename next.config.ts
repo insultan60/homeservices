@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
-/** Short or older paths go to the original homephysiopro.com URLs (301). */
+/* GitHub Pages serves the site from a sub-path (username.github.io/homeservices).
+   The deploy workflow sets NEXT_PUBLIC_BASE_PATH and STATIC_EXPORT=1; both are
+   empty locally and on a normal host. */
+const isExport = process.env.STATIC_EXPORT === "1";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+/** Short or older paths go to the original homephysiopro.com URLs (301). Server hosts only. */
 const redirects: Record<string, string> = {
   "/about": "/about-us/",
   "/contact": "/contact-us/",
@@ -10,10 +16,15 @@ const redirects: Record<string, string> = {
 };
 
 const nextConfig: NextConfig = {
+  output: isExport ? "export" : undefined,
+  basePath,
   trailingSlash: true,
-  async redirects() {
-    return Object.entries(redirects).map(([source, destination]) => ({ source, destination, permanent: true }));
-  },
+  images: { loader: "custom", loaderFile: "./lib/image-loader.ts" },
+  ...(!isExport && {
+    async redirects() {
+      return Object.entries(redirects).map(([source, destination]) => ({ source, destination, permanent: true }));
+    },
+  }),
   turbopack: {
     rules: {
       "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" },

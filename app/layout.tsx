@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: SITE.name,
     locale: "en_PK",
-    images: [{ url: "/images/physio-hero.jpg", width: 2000, height: 1334, alt: "Physiotherapist treating a patient" }],
+    images: [{ url: "/images/home-session-poster.jpg", width: 1280, height: 720, alt: "Physiotherapist exercising with a patient at home" }],
   },
   twitter: { card: "summary_large_image" },
 };
@@ -40,7 +40,7 @@ const business = {
   url: SITE.url,
   telephone: "+92-313-6127383",
   email: SITE.email,
-  image: `${SITE.url}/images/physio-hero.jpg`,
+  image: `${SITE.url}/images/home-session-poster.jpg`,
   priceRange: SITE.price,
   openingHours: "Mo-Su 00:00-23:59",
   areaServed: [

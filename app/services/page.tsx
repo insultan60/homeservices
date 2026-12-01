@@ -18,9 +18,9 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Our Services"
         title={`Physiotherapy services in ${SITE.cities}`}
-        image="/images/physio-leg-stretch.jpg"
+        image="/images/leg-mobility-stretch.jpg"
         crumbs={[{ label: "Services" }]}
-        intro={<p>Six dedicated services and 13 physiotherapy specialties, delivered at your home or in our clinics by certified physiotherapists.</p>}
+        intro={<p>Every service is available as a home visit: a certified physiotherapist comes to you with the equipment needed, anywhere in {SITE.cities}. Clinic sessions are available too.</p>}
       >
         <WhatsAppButton />
       </PageHero>

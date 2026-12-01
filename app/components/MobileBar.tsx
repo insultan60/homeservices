@@ -13,7 +13,7 @@ export default function MobileBar() {
         </a>
         <a href={wa()} target="_blank" rel="noopener" className="flex h-12 items-center justify-center gap-2 rounded-full bg-wa text-sm font-semibold text-white">
           <WhatsAppIcon className="size-5" />
-          WhatsApp
+          Book Home Visit
         </a>
       </div>
     </>

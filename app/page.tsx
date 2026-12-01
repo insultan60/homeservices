@@ -32,13 +32,21 @@ const HIGHLIGHTS = [
 ];
 
 const STEPS = [
-  { title: "Book in a minute", text: `Message us on WhatsApp or call ${SITE.phone}. Choose a home visit or a clinic session at a time that suits you.` },
-  { title: "Assessment & plan", text: "A certified physiotherapist assesses your condition and builds a treatment plan around your goals." },
-  { title: "Move & feel better", text: "Hands-on treatment plus a home exercise programme, so you recover and stay pain free." },
+  { title: "Book your home visit", text: `Message us on WhatsApp or call ${SITE.phone}. Tell us your area and a time that suits you, day or night.` },
+  { title: "We come to your door", text: "A certified physiotherapist arrives with the equipment needed, assesses you and plans your treatment." },
+  { title: "Recover at home", text: "Hands-on treatment plus a simple exercise plan for between visits, so you recover where you are comfortable." },
+];
+
+const HOME_FOR = [
+  "Elderly and bed-bound patients",
+  "Recovery after surgery or fractures",
+  "Stroke and neurological conditions",
+  "New mothers and women’s health",
+  "Children with developmental needs",
+  "Back, neck and joint pain",
 ];
 
 export default function Home() {
-  const intro = paras(home.sections[0]);
   const what = paras(find(home, "So, What is"))[0];
   const why = children(home, "Why Choose");
   const specialties = children(home, "Our Comprehensive");
@@ -52,29 +60,29 @@ export default function Home() {
       {/* Hero: full-bleed photo behind the see-through header */}
       <section>
         <div className="relative isolate overflow-hidden bg-navy-900 pt-[112px]">
-          <HeroVideo src="/videos/physio-hero.mp4" mobileSrc="/videos/physio-hero-mobile.mp4" poster="/images/physio-hero.jpg" rate={0.85} />
+          <HeroVideo src="/videos/physio-hero.mp4" mobileSrc="/videos/physio-hero-mobile.mp4" poster="/images/home-session-poster.jpg" rate={0.85} />
           <div className="absolute inset-0 -z-10 bg-navy-950/35" />
           <div className="absolute inset-0 -z-10 bg-linear-to-r from-navy-950/90 via-navy-950/65 to-brand/30" />
           <Container className="py-20 sm:py-28 lg:py-32">
             <div className="max-w-2xl">
               <div className="animate-rise">
-                <Eyebrow light>Physiotherapy in {SITE.cities}</Eyebrow>
+                <Eyebrow light>Home Physiotherapy · {SITE.cities}</Eyebrow>
               </div>
               <h1 style={{ "--d": "100ms" } as CSSProperties} className="animate-rise mt-6 text-4xl font-extrabold leading-[1.08] text-white sm:text-5xl lg:text-6xl">
                 Physiotherapy at Home in Rawalpindi &amp; Islamabad
               </h1>
-              <p style={{ "--d": "180ms" } as CSSProperties} className="animate-rise mt-5 font-heading text-lg font-bold uppercase tracking-wider text-turq">Move Better. Heal Faster. Live Pain Free.</p>
+              <p style={{ "--d": "180ms" } as CSSProperties} className="animate-rise mt-5 font-heading text-lg font-bold uppercase tracking-wider text-turq">We come to you. 24/7.</p>
               <p style={{ "--d": "250ms" } as CSSProperties} className="animate-rise mt-4 max-w-xl text-lg leading-relaxed text-white/85">
-                {intro[0]}
+                Certified physiotherapists treat you in your own home across {SITE.cities}, bringing everything your session needs. No travel, no waiting rooms, just recovery where you are most comfortable.
               </p>
               <div style={{ "--d": "400ms" } as CSSProperties} className="animate-rise mt-9 flex flex-wrap gap-3">
-                <WhatsAppButton />
-                <ButtonLink href="/services/" variant="outline-light">
-                  Explore Services
+                <WhatsAppButton label="Book a Home Visit" text="Hello Home Physio Pro, I would like to book a physiotherapy home visit." />
+                <ButtonLink href="/physiotherapy-home-services-in-rawalpindi-and-islamabad/" variant="outline-light">
+                  How Home Visits Work
                 </ButtonLink>
               </div>
               <ul style={{ "--d": "500ms" } as CSSProperties} className="animate-rise mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/80">
-                {["Certified DPT physiotherapists", "Home visits 24/7", "Female staff available"].map((t) => (
+                {["Physiotherapist at your door", "All equipment brought", "Female staff available"].map((t) => (
                   <li key={t} className="flex items-center gap-2">
                     <CheckIcon className="size-4 text-turq" />
                     {t}
@@ -111,6 +119,45 @@ export default function Home() {
         </Container>
       </section>
 
+      {/* Home visits: the core service */}
+      <section className="px-3 py-3 sm:px-4">
+        <div className="overflow-hidden rounded-3xl bg-navy-900">
+          <div className="grid lg:grid-cols-2">
+            <div data-reveal="left" className="relative min-h-72 overflow-hidden lg:min-h-full">
+              <Image src="/images/home-visit-exercise.jpg" alt="Physiotherapist guiding an elderly patient through strength exercises at home" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+              <span className="absolute left-5 top-5 rounded-full bg-turq px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-navy-950">Home visits 24/7</span>
+            </div>
+            <div data-reveal="right" className="px-6 py-14 sm:px-12 lg:py-20">
+              <Eyebrow light>Physiotherapy at Home</Eyebrow>
+              <h2 className="mt-4 text-3xl font-extrabold leading-tight text-white sm:text-4xl">Expert treatment in the comfort of your own home</h2>
+              <p className="mt-4 text-[17px] leading-relaxed text-white/75">
+                Travelling to a clinic is hard when you are in pain, recovering from surgery or caring for a parent. Our physiotherapists
+                come to you anywhere in {SITE.cities}, with the equipment needed, for {SITE.price} per {SITE.sessionLength} session.
+              </p>
+              <p className="mt-8 text-sm font-bold uppercase tracking-wider text-turq">Who we treat at home</p>
+              <ul className="mt-4 grid gap-x-6 gap-y-3 sm:grid-cols-2">
+                {HOME_FOR.map((t) => (
+                  <li key={t} className="flex items-center gap-2.5 text-[15px] text-white/90">
+                    <CheckIcon className="size-5 shrink-0 text-turq" />
+                    {t}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-8 text-sm font-bold uppercase tracking-wider text-turq">Areas we visit</p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {SITE.areas.map((a) => (
+                  <span key={a} className="rounded-full border border-white/15 bg-white/5 px-3 py-1 text-sm text-white/85">{a}</span>
+                ))}
+              </div>
+              <div className="mt-10 flex flex-wrap gap-3">
+                <WhatsAppButton label="Book a Home Visit" text="Hello Home Physio Pro, I would like to book a physiotherapy home visit." />
+                <ButtonLink href="/physiotherapy-home-services-in-rawalpindi-and-islamabad/" variant="outline-light">Home Services Details</ButtonLink>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Services */}
       <section className="bg-navy-50 py-20">
         <Container>
@@ -145,7 +192,7 @@ export default function Home() {
         <Container className="grid items-center gap-12 lg:grid-cols-2">
           <div data-reveal="left" className="relative">
             <div className="relative aspect-4/3 overflow-hidden rounded-3xl shadow-xl">
-              <Image src="/images/physio-leg-stretch.jpg" alt="Physiotherapist guiding a patient through a hamstring stretch" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+              <Image src="/images/neck-assessment.jpg" alt="Physiotherapist assessing a patient's neck and shoulders" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
             </div>
             <div className="absolute -bottom-6 right-4 rounded-2xl bg-white p-5 shadow-xl ring-1 ring-navy-100 sm:right-8">
               <p className="font-heading text-3xl font-extrabold text-brand">{SITE.years}+</p>
@@ -166,13 +213,13 @@ export default function Home() {
         <div className="overflow-hidden rounded-3xl bg-navy-900 py-20">
           <Container>
             <SectionHead light eyebrow="Our Specialties" title="Comprehensive physiotherapy services" intro={paras(find(home, "Our Comprehensive"))[0]} />
-            <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="-mx-4 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
               {specialties.map((x, i) => (
                 <div
                   key={x.heading}
                   data-reveal
                   style={{ "--reveal-delay": `${(i % 3) * 90}ms` } as CSSProperties}
-                  className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-turq/40 hover:bg-white/10"
+                  className="group relative w-[82%] shrink-0 snap-start overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 sm:w-auto transition-all duration-300 hover:-translate-y-1 hover:border-turq/40 hover:bg-white/10"
                 >
                   <span className="font-heading text-sm font-extrabold text-turq">{String(i + 1).padStart(2, "0")}</span>
                   <h3 className="mt-3 text-lg font-bold text-white">{x.heading}</h3>
@@ -187,7 +234,7 @@ export default function Home() {
       {/* How it works */}
       <section className="py-20">
         <Container>
-          <SectionHead eyebrow="How It Works" title="Three steps to moving better" intro="Every plan ends with the same goal: you, back to the life you want, without pain." />
+          <SectionHead eyebrow="How It Works" title="How a home visit works" intro="Three simple steps, and you never have to leave the house." />
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {STEPS.map(({ title, text }, i) => (
               <div
@@ -235,10 +282,10 @@ export default function Home() {
           </div>
           <div data-reveal="right" className="grid grid-cols-2 gap-4">
             <div className="relative col-span-2 aspect-video overflow-hidden rounded-3xl shadow-xl">
-              <Image src="/images/physio-exercise.jpg" alt="Physiotherapist supporting a patient during a balance exercise" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+              <Image src="/images/neuro-rehab-walking-support.jpg" alt="Physiotherapist helping a patient stand at home" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
             </div>
             <div className="relative aspect-square overflow-hidden rounded-3xl shadow-lg">
-              <Image src="/images/physio-shoulder.jpg" alt="Physiotherapist treating a patient's shoulder" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" />
+              <Image src="/images/leg-mobility-stretch.jpg" alt="Physiotherapist stretching a patient's leg" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" />
             </div>
             <div className="flex flex-col justify-center rounded-3xl bg-linear-to-br from-brand to-turq-dark p-6 text-white shadow-lg">
               <p className="font-heading text-4xl font-extrabold">24/7</p>

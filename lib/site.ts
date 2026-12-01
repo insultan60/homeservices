@@ -40,22 +40,22 @@ export type Service = {
 export const SERVICES: Service[] = [
   { slug: "physiotherapy-home-services", path: "/physiotherapy-home-services-in-rawalpindi-and-islamabad/", name: "Physiotherapy Home Services", short: "Home Physiotherapy",
     blurb: "A certified physiotherapist comes to your home with the equipment needed, for elderly patients, post-surgery recovery and chronic pain.", icon: "home",
-    image: "/images/physio-hero.jpg", imageAlt: "Physiotherapist treating a patient on a treatment table", popular: true },
+    image: "/images/home-visit-exercise.jpg", imageAlt: "Physiotherapist guiding an elderly patient through strength exercises at home", popular: true },
   { slug: "pre-post-operative-physiotherapy", path: "/pre-and-post-operative-physiotherapy/", name: "Pre & Post Operative Physiotherapy", short: "Pre & Post Surgery",
     blurb: "Prepare your body before surgery and recover strength, movement and confidence safely afterwards.", icon: "scalpel",
-    image: "/images/physio-leg-stretch.jpg", imageAlt: "Physiotherapist guiding a patient through a leg stretch" },
+    image: "/images/post-surgery-crutches-home.jpg", imageAlt: "Physiotherapist with a patient on crutches recovering at home" },
   { slug: "women-health-physiotherapy", path: "/women-health-physiotherapy/", name: "Women’s Health Physiotherapy", short: "Women’s Health",
     blurb: "Pelvic floor care, pregnancy and postnatal recovery and osteoporosis, treated by female physiotherapists.", icon: "woman",
-    image: "/images/physio-shoulder.jpg", imageAlt: "Female physiotherapist treating a patient's shoulder" },
+    image: "/images/womens-health-back-treatment.jpg", imageAlt: "Physiotherapist treating a woman's back" },
   { slug: "pediatric-physiotherapy", path: "/pediatric-physiotherapy-in-rawalpindi-and-islamabad/", name: "Pediatric Physiotherapy", short: "Pediatric",
     blurb: "Gentle, play-based therapy that supports children with developmental, neurological and orthopedic needs.", icon: "child",
-    image: "/images/physio-exercise.jpg", imageAlt: "Physiotherapist supporting a balance exercise" },
+    image: "/images/pediatric-leg-therapy.jpg", imageAlt: "Gentle leg therapy for a child" },
   { slug: "neurological-rehabilitation", path: "/neurological-rehabilitation-in-rawalpindi-and-islamabad/", name: "Neurological Rehabilitation", short: "Neuro Rehab",
     blurb: "Rehabilitation after stroke, brain injury, Parkinson’s and multiple sclerosis to rebuild balance and movement.", icon: "brain",
-    image: "/images/hero-physiotherapy-home-visit.webp", imageAlt: "Physiotherapist stretching a patient's leg during a home visit" },
+    image: "/images/neuro-rehab-walking-support.jpg", imageAlt: "Physiotherapist helping a patient stand and walk at home" },
   { slug: "hijama-cupping-therapy", path: "/hijama-cupping-center-in-rawalpindi-and-islamabad/", name: "Hijama / Cupping Therapy", short: "Hijama / Cupping",
     blurb: "Hygienic hijama by a qualified therapist for headaches, back and neck pain, fatigue and arthritis.", icon: "cup",
-    image: "/images/physio-shoulder.jpg", imageAlt: "Therapist treating a patient's upper back" },
+    image: "/images/back-therapy-session.jpg", imageAlt: "Therapist treating a patient's back" },
 ];
 
 export const NAV = [

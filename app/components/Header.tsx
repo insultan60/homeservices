@@ -107,7 +107,7 @@ export default function Header() {
               className="hidden items-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-dark sm:inline-flex"
             >
               <WhatsAppIcon className="size-4" />
-              Book Now
+              Book Home Visit
             </a>
             <button
               type="button"

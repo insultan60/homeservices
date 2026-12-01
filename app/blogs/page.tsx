@@ -18,7 +18,7 @@ export default function BlogsPage() {
       <PageHero
         eyebrow="Blog"
         title="Physiotherapy guides & recovery tips"
-        image="/images/physio-leg-stretch.jpg"
+        image="/images/neck-assessment.jpg"
         crumbs={[{ label: "Blogs" }]}
         intro={<p>Practical advice from our physiotherapists on pain relief, rehab after surgery and staying active at home.</p>}
       />

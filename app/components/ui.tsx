@@ -87,7 +87,7 @@ export function ButtonLink({
 }
 
 /** "Book on WhatsApp" button, the main way patients book. */
-export function WhatsAppButton({ text, label = "Book a Session", className = "" }: { text?: string; label?: string; className?: string }) {
+export function WhatsAppButton({ text, label = "Book a Home Visit", className = "" }: { text?: string; label?: string; className?: string }) {
   return (
     <ButtonLink href={wa(text)} variant="wa" className={className}>
       <WhatsAppIcon className="size-5" />
@@ -223,8 +223,8 @@ export function PageHero({
 
 /** Closing call to action, used at the foot of most pages. */
 export function CtaBand({
-  title = "Ready to move without pain?",
-  text = `Book a home visit or clinic session. ${SITE.price} per ${SITE.sessionLength} session, with female physiotherapists available.`,
+  title = "Ready for a home visit?",
+  text = `A certified physiotherapist at your door anywhere in ${SITE.cities}, 24/7. ${SITE.price} per ${SITE.sessionLength} session.`,
 }: {
   title?: string;
   text?: string;
@@ -245,8 +245,8 @@ export function CtaBand({
           </div>
           <div className="flex flex-wrap gap-3">
             <ButtonLink href={wa()} variant="white">
-              <WhatsAppIcon className="size-5 text-brand" />
-              Book a Session
+              <WhatsAppIcon className="size-5 text-wa" />
+              Book a Home Visit
             </ButtonLink>
             <ButtonLink href={SITE.phoneHref} variant="outline-light">
               <PhoneIcon className="size-4" />

@@ -19,7 +19,7 @@ export default function ContactForm() {
   };
   return (
     <form onSubmit={submit} className="rounded-3xl border border-navy-100 bg-white p-6 shadow-[0_24px_60px_-30px_rgba(6,38,58,0.35)] sm:p-8">
-      <h2 className="text-2xl font-extrabold text-navy-900">Book an appointment</h2>
+      <h2 className="text-2xl font-extrabold text-navy-900">Book a home visit</h2>
       <p className="mt-2 text-sm text-slate-600">Fill this in and WhatsApp opens with your details ready to send.</p>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <label className="text-sm font-semibold text-navy-800">

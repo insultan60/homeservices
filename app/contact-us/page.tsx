@@ -20,10 +20,10 @@ export default function Contact() {
     <>
       <PageHero
         eyebrow="Contact"
-        title="Book your physiotherapist"
-        image="/images/physio-exercise.jpg"
+        title="Book a home visit"
+        image="/images/post-surgery-crutches-home.jpg"
         crumbs={[{ label: "Contact" }]}
-        intro={<p>Call, WhatsApp or send the form. We confirm your appointment and send a physiotherapist to your home, or see you at one of our clinics.</p>}
+        intro={<p>Call, WhatsApp or send the form with your area. We confirm a time and send a certified physiotherapist to your home, day or night. Clinic visits are available too.</p>}
       />
       <section className="py-16 sm:py-20">
         <Container className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">

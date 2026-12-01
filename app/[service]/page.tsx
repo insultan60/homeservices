@@ -55,9 +55,9 @@ export default async function ServicePage({ params }: PageProps<"/[service]">) {
         title={fix(h1.heading)}
         image={svc.image}
         crumbs={[{ label: "Services", href: "/services/" }, { label: svc.short }]}
-        intro={intro.slice(0, 2).map((p) => <p key={p}>{p}</p>)}
+        intro={intro.slice(0, 2).map((p, i) => <p key={p} className={i ? "hidden sm:block" : "line-clamp-5 sm:line-clamp-none"}>{p}</p>)}
       >
-        <WhatsAppButton text={`Hello, I would like to book ${svc.name}.`} />
+        <WhatsAppButton text={`Hello, I would like to book a home visit for ${svc.name}.`} />
         <ButtonLink href={SITE.phoneHref} variant="outline-light">
           <PhoneIcon className="size-4" />
           {SITE.phone}
@@ -70,7 +70,7 @@ export default async function ServicePage({ params }: PageProps<"/[service]">) {
           <ul className="grid gap-4 sm:grid-cols-3">
             {[
               { icon: WalletIcon, t: `${SITE.price} per session`, d: `${SITE.sessionLength}, all equipment included` },
-              { icon: ClockIcon, t: "Available 24/7", d: `Home visits across ${SITE.cities}` },
+              { icon: ClockIcon, t: "Home visits 24/7", d: `We come to you anywhere in ${SITE.cities}` },
               { icon: UsersIcon, t: "Female physiotherapists", d: "Available on request" },
             ].map(({ icon: Icon, t, d }) => (
               <li key={t} data-reveal className="flex items-center gap-4 rounded-2xl border border-navy-100 bg-white p-5 shadow-sm">

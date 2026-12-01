@@ -13,7 +13,7 @@ export const posts: Post[] = [
     slug: "benefits-of-physiotherapy-at-home",
     title: "7 Benefits of Physiotherapy at Home",
     excerpt: "Why more patients in Rawalpindi and Islamabad choose home physiotherapy for recovery, elderly care and chronic pain.",
-    image: "/images/physio-hero.jpg",
+    image: "/images/home-visit-exercise.jpg",
     date: "2026-11-10",
     category: "Home physiotherapy",
     body: [
@@ -38,7 +38,7 @@ export const posts: Post[] = [
     slug: "recovery-after-knee-replacement",
     title: "Recovering After Knee Replacement: What to Expect",
     excerpt: "A simple guide to the first weeks after knee surgery and how physiotherapy helps you walk confidently again.",
-    image: "/images/physio-leg-stretch.jpg",
+    image: "/images/post-surgery-crutches-home.jpg",
     date: "2026-10-28",
     category: "Post-operative care",
     body: [
@@ -65,7 +65,7 @@ export const posts: Post[] = [
     slug: "simple-exercises-for-lower-back-pain",
     title: "Simple Habits to Ease Lower Back Pain",
     excerpt: "Everyday changes that reduce back pain, and the signs that it is time to see a physiotherapist.",
-    image: "/images/physio-exercise.jpg",
+    image: "/images/back-therapy-session.jpg",
     date: "2026-10-12",
     category: "Pain relief",
     body: [

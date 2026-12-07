@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import HeroVideo from "./components/HeroVideo";
+import { ServiceIcon } from "./components/Icons";
 import { children, faqs, find, getPage, lists, paras } from "@/lib/content";
 import { posts, fmtDate } from "@/lib/blogs";
 import { SERVICES, SITE, wa } from "@/lib/site";
@@ -38,20 +39,18 @@ const STEPS = [
 ];
 
 const HOME_FOR = [
-  "Elderly and bed-bound patients",
-  "Recovery after surgery or fractures",
-  "Stroke and neurological conditions",
-  "New mothers and women’s health",
-  "Children with developmental needs",
-  "Back, neck and joint pain",
+  "Stroke, paralysis and bed-bound patients",
+  "After knee or hip replacement and fractures",
+  "Recovery after ICU or a hospital stay",
+  "Parkinson’s and other neurological disorders",
+  "Children with cerebral palsy or delayed milestones",
+  "Severe back pain, neck pain and sciatica",
 ];
 
 export default function Home() {
   const what = paras(find(home, "So, What is"))[0];
   const why = children(home, "Why Choose");
-  const specialties = children(home, "Our Comprehensive");
   const who = lists(find(home, "Who Needs"));
-  const conditions = lists(find(home, "What Physical Conditions"));
   const benefits = lists(find(home, "What are the benefits"));
   const qa = faqs(home);
 
@@ -77,8 +76,8 @@ export default function Home() {
               </p>
               <div style={{ "--d": "400ms" } as CSSProperties} className="animate-rise mt-9 flex flex-wrap gap-3">
                 <WhatsAppButton label="Book a Home Visit" text="Hello Home Physio Pro, I would like to book a physiotherapy home visit." />
-                <ButtonLink href="/physiotherapy-home-services-in-rawalpindi-and-islamabad/" variant="outline-light">
-                  How Home Visits Work
+                <ButtonLink href="/services/" variant="outline-light">
+                  Our 15 Services
                 </ButtonLink>
               </div>
               <ul style={{ "--d": "500ms" } as CSSProperties} className="animate-rise mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/80">
@@ -151,7 +150,7 @@ export default function Home() {
               </div>
               <div className="mt-10 flex flex-wrap gap-3">
                 <WhatsAppButton label="Book a Home Visit" text="Hello Home Physio Pro, I would like to book a physiotherapy home visit." />
-                <ButtonLink href="/physiotherapy-home-services-in-rawalpindi-and-islamabad/" variant="outline-light">Home Services Details</ButtonLink>
+                <ButtonLink href="/services/" variant="outline-light">All 15 Services</ButtonLink>
               </div>
             </div>
           </div>
@@ -163,11 +162,11 @@ export default function Home() {
         <Container>
           <SectionHead
             eyebrow="Our Services"
-            title="Physiotherapy care for every stage of recovery"
-            intro="Six dedicated services, each delivered at your home or in our clinics by a certified physiotherapist."
+            title="Most booked home services"
+            intro="We treat 15 conditions at home. These are the ones families call us for most."
           />
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {SERVICES.map((s, i) => (
+            {SERVICES.filter((s) => s.popular).map((s, i) => (
               <Reveal key={s.slug} delay={(i % 3) * 120}>
                 <ServiceCard service={s} />
               </Reveal>
@@ -212,19 +211,25 @@ export default function Home() {
       <section className="px-3 py-3 sm:px-4">
         <div className="overflow-hidden rounded-3xl bg-navy-900 py-20">
           <Container>
-            <SectionHead light eyebrow="Our Specialties" title="Comprehensive physiotherapy services" intro={paras(find(home, "Our Comprehensive"))[0]} />
+            <SectionHead light eyebrow="What We Treat" title="All 15 conditions we treat at home" intro={`Every one of these is treated at your home by a certified physiotherapist, anywhere in ${SITE.cities}.`} />
             <div className="-mx-4 mt-12 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-4 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
-              {specialties.map((x, i) => (
-                <div
-                  key={x.heading}
+              {SERVICES.map((x, i) => (
+                <Link
+                  key={x.slug}
+                  href={x.path}
                   data-reveal
                   style={{ "--reveal-delay": `${(i % 3) * 90}ms` } as CSSProperties}
-                  className="group relative w-[82%] shrink-0 snap-start overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-6 sm:w-auto transition-all duration-300 hover:-translate-y-1 hover:border-turq/40 hover:bg-white/10"
+                  className="group relative flex w-[82%] shrink-0 snap-start items-start gap-4 overflow-hidden rounded-2xl border border-white/10 bg-white/5 p-5 sm:w-auto transition-all duration-300 hover:-translate-y-1 hover:border-turq/40 hover:bg-white/10"
                 >
-                  <span className="font-heading text-sm font-extrabold text-turq">{String(i + 1).padStart(2, "0")}</span>
-                  <h3 className="mt-3 text-lg font-bold text-white">{x.heading}</h3>
-                  <p className="mt-2 line-clamp-4 text-[15px] leading-relaxed text-white/70">{paras(x)[0]}</p>
-                </div>
+                  <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-turq/15 text-turq">
+                    <ServiceIcon name={x.icon} className="size-6" />
+                  </span>
+                  <span>
+                    <span className="font-heading text-xs font-extrabold text-turq">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="mt-1 block font-bold leading-snug text-white">{x.name}</span>
+                    <span className="mt-2 inline-block text-sm font-semibold text-turq group-hover:underline">Learn more →</span>
+                  </span>
+                </Link>
               ))}
             </div>
           </Container>
@@ -299,9 +304,19 @@ export default function Home() {
       <section className="py-20">
         <Container className="grid gap-12 lg:grid-cols-2">
           <div>
-            <SectionHead center={false} eyebrow="Conditions We Treat" title="Back pain, frozen shoulder, sciatica and more" intro={paras(find(home, "What Physical Conditions"))[0]} />
+            <SectionHead center={false} eyebrow="Why At Home" title="Why families choose home physiotherapy" intro="For patients who are weak, in pain or recovering from surgery, the journey to a clinic is often the hardest part. We remove it." />
             <div className="mt-8">
-              <Checklist items={conditions} two />
+              <Checklist
+                two
+                items={[
+                  "No travel for weak or bed-bound patients",
+                  "Treatment in the rooms the patient lives in",
+                  "Family can watch and learn the exercises",
+                  "Lower infection risk after surgery or ICU",
+                  "Visits available 24/7, at a time that suits you",
+                  "Female physiotherapists on request",
+                ]}
+              />
             </div>
           </div>
           <div className="rounded-3xl border border-navy-100 bg-white p-8 shadow-sm" data-reveal>

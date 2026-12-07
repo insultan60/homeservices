@@ -13,6 +13,13 @@ const redirects: Record<string, string> = {
   "/blog": "/blogs/",
   "/shop": "/product/soothex-pain-relief-oil/",
   "/product-category/liquid": "/product/soothex-pain-relief-oil/",
+  // Old service pages, replaced by the 15 home-care conditions
+  "/physiotherapy-home-services-in-rawalpindi-and-islamabad": "/services/",
+  "/pre-and-post-operative-physiotherapy": "/knee-hip-replacement-physiotherapy-at-home/",
+  "/women-health-physiotherapy": "/services/",
+  "/pediatric-physiotherapy-in-rawalpindi-and-islamabad": "/pediatric-physiotherapy-cerebral-palsy-at-home/",
+  "/neurological-rehabilitation-in-rawalpindi-and-islamabad": "/stroke-paralysis-physiotherapy-at-home/",
+  "/hijama-cupping-center-in-rawalpindi-and-islamabad": "/services/",
 };
 
 const nextConfig: NextConfig = {

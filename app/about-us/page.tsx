@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Us & Our Physiotherapy Team",
-  description: "Meet the certified physiotherapists, surgeon, speech therapist and hijama therapist behind Home Physio Pro in Rawalpindi & Islamabad.",
+  description: "Meet the certified physiotherapists behind Home Physio Pro, treating patients at home across Rawalpindi & Islamabad.",
   alternates: { canonical: "/about-us/" },
 };
 

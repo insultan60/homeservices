@@ -80,7 +80,7 @@ export default function Header() {
                   </Link>
                   {item.sub && (
                     <div className="invisible absolute left-0 top-full pt-2 opacity-0 transition-all group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
-                      <ul className="w-72 rounded-2xl border border-navy-100 bg-white p-2 shadow-xl">
+                      <ul className="grid w-[34rem] grid-cols-2 gap-x-1 rounded-2xl border border-navy-100 bg-white p-2 shadow-xl">
                         {item.sub.map((s) => (
                           <li key={s.href}>
                             <Link

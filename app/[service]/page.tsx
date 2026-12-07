@@ -1,43 +1,34 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
-import Sections from "../components/Sections";
-import { Container, CtaBand, FaqList, JsonLd, PageHero, Reveal, SectionHead, ServiceCard, WhatsAppButton, ButtonLink, faqSchema } from "../components/ui";
+import { ButtonLink, Checklist, Container, CtaBand, FaqList, JsonLd, PageHero, Reveal, SectionHead, ServiceCard, WhatsAppButton, faqSchema } from "../components/ui";
 import { ClockIcon, PhoneIcon, UsersIcon, WalletIcon } from "../components/Icons";
-import { faqs, getPage, paras } from "@/lib/content";
 import { SERVICES, SITE } from "@/lib/site";
 
 export const dynamicParams = false;
 
-const CTA_RE = /^(start your|schedule your|get started|contact us)/i;
-const fix = (t: string) => t.replace("Isalambad", "Islamabad");
-
 export function generateStaticParams() {
-  return SERVICES.map((s) => ({ service: s.path.slice(1, -1) }));
+  return SERVICES.map((s) => ({ service: s.slug }));
 }
 
-const bySegment = (seg: string) => SERVICES.find((s) => s.path === `/${seg}/`);
+const bySlug = (slug: string) => SERVICES.find((s) => s.slug === slug);
 
 export async function generateMetadata({ params }: PageProps<"/[service]">): Promise<Metadata> {
-  const svc = bySegment((await params).service);
+  const svc = bySlug((await params).service);
   if (!svc) return {};
-  const p = getPage(svc.slug);
   return {
-    title: fix(p.title.replace(/\s*[-|]\s*Home Physio Pro$/i, "")),
-    description: p.description || svc.blurb,
+    title: `${svc.short} Physiotherapy at Home in Rawalpindi & Islamabad`,
+    description: svc.blurb,
     alternates: { canonical: svc.path },
     openGraph: { images: [svc.image] },
   };
 }
 
 export default async function ServicePage({ params }: PageProps<"/[service]">) {
-  const svc = bySegment((await params).service);
+  const svc = bySlug((await params).service);
   if (!svc) notFound();
-  const page = getPage(svc.slug);
-  const h1 = page.sections.find((s) => s.level === 1) ?? page.sections[0];
-  const intro = paras(h1);
-  const body = page.sections.filter((s) => s !== h1 && !CTA_RE.test(s.heading));
-  const ctaSec = [...page.sections].reverse().find((s) => CTA_RE.test(s.heading));
-  const qa = faqs(page);
+  const idx = SERVICES.indexOf(svc);
+  const more = [1, 2, 3].map((d) => SERVICES[(idx + d) % SERVICES.length]);
 
   const schema = {
     "@context": "https://schema.org",
@@ -51,11 +42,11 @@ export default async function ServicePage({ params }: PageProps<"/[service]">) {
   return (
     <>
       <PageHero
-        eyebrow={svc.short}
-        title={fix(h1.heading)}
+        eyebrow="Home Physiotherapy"
+        title={svc.name}
         image={svc.image}
         crumbs={[{ label: "Services", href: "/services/" }, { label: svc.short }]}
-        intro={intro.slice(0, 2).map((p, i) => <p key={p} className={i ? "hidden sm:block" : "line-clamp-5 sm:line-clamp-none"}>{p}</p>)}
+        intro={<p>{svc.blurb}</p>}
       >
         <WhatsAppButton text={`Hello, I would like to book a home visit for ${svc.name}.`} />
         <ButtonLink href={SITE.phoneHref} variant="outline-light">
@@ -87,39 +78,68 @@ export default async function ServicePage({ params }: PageProps<"/[service]">) {
         </Container>
       </section>
 
-      <Sections sections={body} />
-
-      {qa.length > 0 && (
-        <section className="bg-navy-50 py-20">
-          <Container className="max-w-3xl">
-            <SectionHead eyebrow="FAQ" title="Frequently asked questions" />
-            <div className="mt-10">
-              <FaqList items={qa} openFirst />
-            </div>
-          </Container>
-          <JsonLd data={faqSchema(qa)} />
-        </section>
-      )}
-
-      <section className="py-20">
-        <Container>
-          <SectionHead eyebrow="More Services" title="Other ways we can help" />
-          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {SERVICES.filter((s) => s.slug !== svc.slug)
-              .slice(0, 3)
-              .map((s, i) => (
-                <Reveal key={s.slug} delay={i * 120}>
-                  <ServiceCard service={s} />
-                </Reveal>
+      {/* About the condition */}
+      <section className="py-14 sm:py-20">
+        <Container className="grid items-center gap-12 lg:grid-cols-2">
+          <div data-reveal="left" className="relative aspect-4/3 overflow-hidden rounded-3xl shadow-xl">
+            <Image src={svc.image} alt={svc.imageAlt} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+          </div>
+          <div>
+            <SectionHead center={false} eyebrow="About the condition" title={`${svc.short}: physiotherapy at home`} />
+            <div className="mt-6 space-y-4 text-[17px] leading-relaxed text-slate-600">
+              {svc.intro.map((p) => (
+                <p key={p}>{p}</p>
               ))}
+            </div>
           </div>
         </Container>
       </section>
 
-      <CtaBand
-        title={ctaSec && ctaSec.heading.length <= 60 ? ctaSec.heading.replace(/!$/, "") : undefined}
-        text={ctaSec ? paras(ctaSec)[0] || undefined : undefined}
-      />
+      {/* Who it's for + what we do */}
+      <section className="bg-navy-50 py-14 sm:py-20">
+        <Container className="grid gap-8 lg:grid-cols-2">
+          <div className="rounded-3xl border border-navy-100 bg-white p-7 shadow-sm sm:p-9" data-reveal>
+            <h2 className="text-2xl font-extrabold text-navy-900">Who this helps</h2>
+            <div className="mt-6">
+              <Checklist items={svc.helps} />
+            </div>
+          </div>
+          <div className="rounded-3xl bg-navy-900 p-7 text-white shadow-sm sm:p-9" data-reveal>
+            <h2 className="text-2xl font-extrabold">What we do at your home</h2>
+            <div className="mt-6">
+              <Checklist items={svc.treat} light />
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      <section className="py-14 sm:py-20">
+        <Container className="max-w-3xl">
+          <SectionHead eyebrow="FAQ" title="Frequently asked questions" />
+          <div className="mt-10">
+            <FaqList items={svc.faqs} openFirst />
+          </div>
+        </Container>
+        <JsonLd data={faqSchema(svc.faqs)} />
+      </section>
+
+      <section className="bg-navy-50 py-20">
+        <Container>
+          <SectionHead eyebrow="More Services" title="Other conditions we treat at home" />
+          <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {more.map((s, i) => (
+              <Reveal key={s.slug} delay={i * 120}>
+                <ServiceCard service={s} />
+              </Reveal>
+            ))}
+          </div>
+          <div className="mt-10 text-center">
+            <ButtonLink href="/services/" variant="outline">View all 15 services</ButtonLink>
+          </div>
+        </Container>
+      </section>
+
+      <CtaBand />
       <JsonLd data={schema} />
     </>
   );

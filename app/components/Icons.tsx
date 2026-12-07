@@ -141,13 +141,23 @@ export const ActivityIcon = (p: P) => (
   </svg>
 );
 
-export type ServiceIconName = "home" | "scalpel" | "woman" | "child" | "brain" | "cup";
+export type ServiceIconName = "home" | "scalpel" | "woman" | "child" | "brain" | "cup" | "bed" | "spine" | "walk" | "joint" | "bone" | "pulse" | "cane" | "face" | "lungs" | "heart";
 const SERVICE: Record<ServiceIconName, React.ReactNode> = {
   home: (<><path d="M3 11.5 12 4l9 7.5" /><path d="M5.5 9.8V20h13V9.8" /><circle cx="12" cy="12" r="1.6" /><path d="M9.5 18c0-1.7 1.1-3 2.5-3s2.5 1.3 2.5 3" /></>),
   scalpel: (<><path d="M4 20 16 8l3 3L9 21H4z" /><path d="m16 8 2-2a2 2 0 0 1 3 3l-2 2" /><path d="M8 16l2 2" /></>),
   woman: (<><circle cx="12" cy="8" r="5" /><path d="M12 13v8M9 18h6" /></>),
   child: (<><circle cx="12" cy="5.5" r="2.5" /><path d="M12 8v6M8 11l4-1.5 4 1.5M9.5 21l2.5-7 2.5 7" /></>),
   brain: (<><path d="M9.5 3A3 3 0 0 0 6.6 6.8 3 3 0 0 0 4.5 11a3 3 0 0 0 1.2 4.5A3.3 3.3 0 0 0 9.5 21V3z" /><path d="M14.5 3a3 3 0 0 1 2.9 3.8A3 3 0 0 1 19.5 11a3 3 0 0 1-1.2 4.5 3.3 3.3 0 0 1-3.8 5.5V3z" /></>),
+  bed: (<><path d="M3 7v12M3 14h18v5M21 14v-2a3 3 0 0 0-3-3h-7v5" /><circle cx="7" cy="11" r="2" /></>),
+  spine: (<><path d="M12 2v20" /><rect x="8.5" y="3" width="7" height="3.5" rx="1.5" /><rect x="8" y="8.5" width="8" height="3.5" rx="1.5" /><rect x="8" y="14" width="8" height="3.5" rx="1.5" /><path d="M9.5 20h5" /></>),
+  walk: (<><circle cx="13" cy="4" r="2" /><path d="m9 21 2-6 3 2v4M11 15l1-6 3 2 3 1M12 9l-4 2-1 4" /></>),
+  joint: (<><circle cx="12" cy="12" r="3" /><path d="M10 9.5 6 3M14 14.5l4 6.5M6 3h3M15 21h3" /></>),
+  bone: (<><path d="M17 10c.7.7 2.3.5 3-.5a2.1 2.1 0 0 0-2.5-3 2.1 2.1 0 0 0-3-2.5c-1 .7-1.2 2.3-.5 3l-6 6c-.7-.7-2.3-.5-3 .5a2.1 2.1 0 0 0 2.5 3 2.1 2.1 0 0 0 3 2.5c1-.7 1.2-2.3.5-3z" /></>),
+  pulse: (<><path d="M3 12h4l2-5 4 10 2-5h6" /></>),
+  cane: (<><circle cx="10" cy="4" r="2" /><path d="M10 7v6l-2 8M10 13l3 8M7 10l3-1 3 2M17 11a2 2 0 0 0-2-2v12" /></>),
+  face: (<><circle cx="12" cy="12" r="9" /><path d="M9 10h.01M15 10h.01M8.5 15c1 1 2.2 1.5 3.5 1.5" /></>),
+  lungs: (<><path d="M12 3v8M12 11l-3 2M12 11l3 2" /><path d="M8.5 7C5 7 3 13 3 17c0 2 1 3 3 3 2.5 0 3.5-1.5 3.5-4V9a2 2 0 0 0-1-2zM15.5 7C19 7 21 13 21 17c0 2-1 3-3 3-2.5 0-3.5-1.5-3.5-4V9a2 2 0 0 1 1-2z" /></>),
+  heart: (<><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6a5 5 0 1 1 7.5 6.6z" /></>),
   cup: (<><path d="M6 9h12l-1.5 9.5a2 2 0 0 1-2 1.5h-5a2 2 0 0 1-2-1.5z" /><path d="M8 9a4 4 0 0 1 8 0" /><path d="M12 3v2" /></>),
 };
 export const ServiceIcon = ({ name, ...p }: P & { name: ServiceIconName }) => <svg {...base(p)}>{SERVICE[name]}</svg>;

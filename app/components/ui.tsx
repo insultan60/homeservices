@@ -140,7 +140,7 @@ export function ServiceCard({ service }: { service: Service }) {
           </span>
           <span className="inline-flex items-center gap-1.5">
             <CheckIcon className="size-4 text-brand" strokeWidth={3} />
-            Home or clinic
+            Home visit
           </span>
         </div>
         <p className="mt-4 line-clamp-3 text-[15px] leading-6 text-slate-600">{service.blurb}</p>

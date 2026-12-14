@@ -1,14 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="hp-g" x1="8" y1="6" x2="56" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0aa5e6"/><stop offset="1" stop-color="#06456b"/>
-    </linearGradient>
-  </defs>
-  <path d="M29.4 5.9a4.2 4.2 0 0 1 5.2 0l21.8 17.3A4.2 4.2 0 0 1 58 26.5V54a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5V26.5a4.2 4.2 0 0 1 1.6-3.3Z" fill="url(#hp-g)"/>
-  <circle cx="32" cy="23" r="4.4" fill="#01edc9"/>
-  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M23 26.5 32 33.5 41 26.5"/>
-    <path d="M32 33.5V42"/>
-    <path d="M26 51.5 32 42 38 51.5"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="hp-b" x1="20" y1="4" x2="40" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0aa5e6"/><stop offset="1" stop-color="#06456b"/></linearGradient><linearGradient id="hp-t" x1="30" y1="20" x2="58" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#01edc9"/><stop offset="1" stop-color="#0a9c8c"/></linearGradient></defs>
+<path d="M41 4.6A28 28 0 0 0 20 59.5" fill="none" stroke="url(#hp-b)" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="40" cy="11" r="4.6" fill="url(#hp-b)"/>
+<path d="M43 18.5C34 18 25 21 18.5 28.5 27 24 34 22.5 39 23 33 29 31 35 33.5 41 36 47 32 53 27 60 37 54 41 46 38.5 39 36.5 33 38.5 26 43 18.5Z" fill="url(#hp-b)"/>
+<g fill="url(#hp-t)"><path d="M30 57.5C45 59.5 57 51 57 37.5 57 31 55.5 26 53.5 22.5 51.5 28 50.5 33 47 37.5 44 41.5 40 44 36 45.5 37 50 34.5 54.5 30 57.5Z"/><path d="M50.6 31.4 50.5 17.5C50.5 16 52.3 16 52.4 17.5L53.3 27.5Z"/><path d="M47.6 34.2 46.8 21C46.7 19.6 48.5 19.5 48.7 21L50 30.5Z"/></g>
+<g fill="#0aa5e6"><circle cx="31" cy="20.5" r="1.5"/><circle cx="27" cy="25.5" r="1.7"/><circle cx="24" cy="31" r="1.8"/><circle cx="22.4" cy="37" r="1.8"/><circle cx="22" cy="43" r="1.7"/><circle cx="22.6" cy="49" r="1.5"/></g></svg>

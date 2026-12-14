@@ -14,8 +14,8 @@ const montserrat = Montserrat({ subsets: ["latin"], weight: ["600", "700", "800"
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Physiotherapy at Home in Rawalpindi & Islamabad | Home Physio Pro",
-    template: "%s | Home Physio Pro",
+    default: "Physiotherapy at Home in Rawalpindi & Islamabad | Home Physiotherapy",
+    template: "%s | Home Physiotherapy",
   },
   description:
     "Certified physiotherapists at your home or in clinic across Rawalpindi & Islamabad. Stroke and paralysis, bed-bound care, joint replacement and fracture rehab, back pain, chest physio, cerebral palsy and more. Rs 3,000 per session, 24/7.",

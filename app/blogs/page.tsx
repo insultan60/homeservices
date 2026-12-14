@@ -8,7 +8,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Physiotherapy Blog & Health Tips",
-  description: `Physiotherapy guides and recovery tips from the Home Physio Pro team in ${SITE.cities}.`,
+  description: `Physiotherapy guides and recovery tips from the Home Physiotherapy team in ${SITE.cities}.`,
   alternates: { canonical: "/blogs/" },
 };
 

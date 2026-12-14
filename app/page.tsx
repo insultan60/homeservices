@@ -75,7 +75,7 @@ export default function Home() {
                 Certified physiotherapists treat you in your own home across {SITE.cities}, bringing everything your session needs. No travel, no waiting rooms, just recovery where you are most comfortable.
               </p>
               <div style={{ "--d": "400ms" } as CSSProperties} className="animate-rise mt-9 flex flex-wrap gap-3">
-                <WhatsAppButton label="Book a Home Visit" text="Hello Home Physio Pro, I would like to book a physiotherapy home visit." />
+                <WhatsAppButton label="Book a Home Visit" text="Hello Home Physiotherapy, I would like to book a physiotherapy home visit." />
                 <ButtonLink href="/services/" variant="outline-light">
                   Our 15 Services
                 </ButtonLink>
@@ -149,7 +149,7 @@ export default function Home() {
                 ))}
               </div>
               <div className="mt-10 flex flex-wrap gap-3">
-                <WhatsAppButton label="Book a Home Visit" text="Hello Home Physio Pro, I would like to book a physiotherapy home visit." />
+                <WhatsAppButton label="Book a Home Visit" text="Hello Home Physiotherapy, I would like to book a physiotherapy home visit." />
                 <ButtonLink href="/services/" variant="outline-light">All 15 Services</ButtonLink>
               </div>
             </div>
@@ -267,7 +267,7 @@ export default function Home() {
       <section className="bg-navy-50 py-20">
         <Container className="grid items-center gap-12 lg:grid-cols-2">
           <div>
-            <SectionHead center={false} eyebrow="Why Home Physio Pro" title="The reliable choice for lasting pain relief" />
+            <SectionHead center={false} eyebrow="Why Home Physiotherapy" title="The reliable choice for lasting pain relief" />
             <ul className="mt-8 space-y-4">
               {why.map((w, i) => (
                 <li key={w.heading} data-reveal style={{ "--reveal-delay": `${i * 90}ms` } as CSSProperties} className="flex gap-3">

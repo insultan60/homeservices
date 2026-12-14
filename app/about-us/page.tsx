@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Us & Our Physiotherapy Team",
-  description: "Meet the certified physiotherapists behind Home Physio Pro, treating patients at home across Rawalpindi & Islamabad.",
+  description: "Meet the certified physiotherapists behind Home Physiotherapy, treating patients at home across Rawalpindi & Islamabad.",
   alternates: { canonical: "/about-us/" },
 };
 
@@ -51,7 +51,7 @@ export default function About() {
         <Container className="grid items-center gap-12 lg:grid-cols-2">
           <div data-reveal="left">
             <Eyebrow>Who We Are</Eyebrow>
-            <h2 className="mt-4 text-3xl font-extrabold text-navy-900 sm:text-4xl">Welcome to Home Physio Pro</h2>
+            <h2 className="mt-4 text-3xl font-extrabold text-navy-900 sm:text-4xl">Welcome to Home Physiotherapy</h2>
             <div className="mt-5 space-y-4 text-[16px] leading-relaxed text-slate-700">
               {welcome.slice(1).map((p) => (
                 <p key={p}>{p}</p>

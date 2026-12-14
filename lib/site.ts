@@ -1,7 +1,7 @@
 
 /** Business details. Header, footer, contact page and structured data all read from here. */
 export const SITE = {
-  name: "Home Physio Pro",
+  name: "Home Physiotherapy",
   tagline: "Physiotherapy at your door",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://homephysiopro.com",
   phone: "0313 6127383",
@@ -21,7 +21,7 @@ export const SITE = {
   ],
 } as const;
 
-export const wa = (text = "Hello Home Physio Pro, I would like to book a physiotherapy session.") =>
+export const wa = (text = "Hello Home Physiotherapy, I would like to book a physiotherapy session.") =>
   `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
 
 export { SERVICES, type Service } from "./services";

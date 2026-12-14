@@ -14,7 +14,7 @@ export default function ContactForm() {
     setF({ ...f, [k]: e.target.value });
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
-    const text = `Hello Home Physio Pro,\nName: ${f.name}\nPhone: ${f.phone}\nService: ${f.service}\nWhere: ${f.where}${f.area ? ` (${f.area})` : ""}\n${f.message}`;
+    const text = `Hello Home Physiotherapy,\nName: ${f.name}\nPhone: ${f.phone}\nService: ${f.service}\nWhere: ${f.where}${f.area ? ` (${f.area})` : ""}\n${f.message}`;
     window.open(wa(text), "_blank", "noopener");
   };
   return (

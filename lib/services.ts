@@ -1,6 +1,6 @@
 import type { ServiceIconName } from "@/app/components/Icons";
 
-/** The 15 conditions Home Physio Pro treats at home. Each gets its own page at `path`. */
+/** The 15 conditions Home Physiotherapy treats at home. Each gets its own page at `path`. */
 export type Service = {
   slug: string;
   path: string;

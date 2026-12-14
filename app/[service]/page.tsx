@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ButtonLink, Checklist, Container, CtaBand, FaqList, JsonLd, PageHero, Reveal, SectionHead, ServiceCard, WhatsAppButton, faqSchema } from "../components/ui";
 import { ClockIcon, PhoneIcon, UsersIcon, WalletIcon } from "../components/Icons";
 import { SERVICES, SITE } from "@/lib/site";
+import { SERVICE_DETAILS } from "@/lib/service-details";
 
 export const dynamicParams = false;
 
@@ -19,6 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/[service]">): Pro
   return {
     title: `${svc.short} Physiotherapy at Home in Rawalpindi & Islamabad`,
     description: svc.blurb,
+    keywords: SERVICE_DETAILS[svc.slug]?.keywords,
     alternates: { canonical: svc.path },
     openGraph: { images: [svc.image] },
   };
@@ -28,6 +30,8 @@ export default async function ServicePage({ params }: PageProps<"/[service]">) {
   const svc = bySlug((await params).service);
   if (!svc) notFound();
   const idx = SERVICES.indexOf(svc);
+  const det = SERVICE_DETAILS[svc.slug];
+  const faqs = det ? [...svc.faqs, ...det.faqs] : svc.faqs;
   const more = [1, 2, 3].map((d) => SERVICES[(idx + d) % SERVICES.length]);
 
   const schema = {
@@ -113,14 +117,74 @@ export default async function ServicePage({ params }: PageProps<"/[service]">) {
         </Container>
       </section>
 
+      {det && (
+        <>
+          {/* In depth */}
+          <section className="py-14 sm:py-20">
+            <Container className="grid gap-10 lg:grid-cols-2">
+              {det.overview.map((o) => (
+                <div key={o.h} data-reveal>
+                  <h2 className="text-2xl font-extrabold text-navy-900 sm:text-3xl">{o.h}</h2>
+                  <div className="mt-5 space-y-4 text-[17px] leading-relaxed text-slate-600">
+                    {o.p.map((p) => (
+                      <p key={p}>{p}</p>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </Container>
+          </section>
+
+          {/* Treatment plan */}
+          <section className="bg-navy-50 py-14 sm:py-20">
+            <Container>
+              <SectionHead eyebrow="Your treatment plan" title={`What a typical course of ${svc.short} physiotherapy looks like`} />
+              <ol className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+                {det.plan.map((st, i) => (
+                  <li key={st.title} data-reveal className="relative rounded-3xl border border-navy-100 bg-white p-6 shadow-sm">
+                    <span className="grid size-10 place-items-center rounded-full bg-brand font-heading font-extrabold text-white">{i + 1}</span>
+                    <span className="mt-4 block text-xs font-bold uppercase tracking-widest text-brand">{st.stage}</span>
+                    <h3 className="mt-1 text-lg font-extrabold text-navy-900">{st.title}</h3>
+                    <p className="mt-2 text-[15px] leading-relaxed text-slate-600">{st.d}</p>
+                  </li>
+                ))}
+              </ol>
+              <p className="mt-8 text-center text-sm text-slate-500">Every plan is set after the first assessment and follows your doctor&apos;s advice.</p>
+            </Container>
+          </section>
+
+          {/* Goals + home tips + red flags */}
+          <section className="py-14 sm:py-20">
+            <Container className="grid gap-8 lg:grid-cols-3">
+              <div data-reveal className="rounded-3xl border border-navy-100 bg-white p-7 shadow-sm">
+                <h2 className="text-xl font-extrabold text-navy-900">Recovery goals</h2>
+                <div className="mt-5"><Checklist items={det.goals} /></div>
+              </div>
+              <div data-reveal className="rounded-3xl border border-navy-100 bg-white p-7 shadow-sm">
+                <h2 className="text-xl font-extrabold text-navy-900">Tips for the family between visits</h2>
+                <div className="mt-5"><Checklist items={det.homeTips} /></div>
+              </div>
+              <div data-reveal className="rounded-3xl border border-red-100 bg-red-50 p-7">
+                <h2 className="text-xl font-extrabold text-red-900">When to call the doctor</h2>
+                <ul className="mt-5 space-y-3 text-[15px] leading-relaxed text-red-900/80">
+                  {det.whenToCall.map((w) => (
+                    <li key={w} className="flex gap-3"><span aria-hidden="true" className="mt-2 size-1.5 shrink-0 rounded-full bg-red-500" />{w}</li>
+                  ))}
+                </ul>
+              </div>
+            </Container>
+          </section>
+        </>
+      )}
+
       <section className="py-14 sm:py-20">
         <Container className="max-w-3xl">
           <SectionHead eyebrow="FAQ" title="Frequently asked questions" />
           <div className="mt-10">
-            <FaqList items={svc.faqs} openFirst />
+            <FaqList items={faqs} openFirst />
           </div>
         </Container>
-        <JsonLd data={faqSchema(svc.faqs)} />
+        <JsonLd data={faqSchema(faqs)} />
       </section>
 
       <section className="bg-navy-50 py-20">

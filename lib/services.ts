@@ -26,7 +26,7 @@ export const SERVICES: Service[] = [
     short: "Stroke & Paralysis",
     blurb: "Rebuild movement, balance and independence after a stroke, with one-sided weakness or paralysis treated at home.",
     icon: "brain",
-    image: "/images/neuro-rehab-walking-support.jpg",
+    image: "https://images.pexels.com/photos/31234755/pexels-photo-31234755.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist helping a stroke patient stand and walk at home",
     popular: true,
     intro: [
@@ -46,7 +46,7 @@ export const SERVICES: Service[] = [
     short: "Bed-Bound Patients",
     blurb: "Gentle, safe care for patients who cannot leave bed, to prevent bedsores and stiffness and to rebuild strength step by step.",
     icon: "bed",
-    image: "/images/home-visit-exercise.jpg",
+    image: "https://images.pexels.com/photos/18459192/pexels-photo-18459192.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist guiding an elderly patient through gentle exercises at home",
     popular: true,
     intro: [
@@ -66,7 +66,7 @@ export const SERVICES: Service[] = [
     short: "Spinal Cord Injury",
     blurb: "Long-term rehabilitation at home to build strength, protect the body and achieve the greatest independence possible after SCI.",
     icon: "spine",
-    image: "/images/back-therapy-session.jpg",
+    image: "https://images.pexels.com/photos/20860610/pexels-photo-20860610.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist treating a patient's back",
     intro: [
       "A spinal cord injury affects movement and sensation below the level of the injury. Rehabilitation is a long journey, and consistent physiotherapy helps the patient make the most of the function they have.",
@@ -85,7 +85,7 @@ export const SERVICES: Service[] = [
     short: "Parkinson’s & Neuro",
     blurb: "Keep moving with Parkinson’s, MS and other neurological conditions: walking, balance and flexibility, treated at home.",
     icon: "walk",
-    image: "/images/leg-mobility-stretch.jpg",
+    image: "https://images.pexels.com/photos/29372719/pexels-photo-29372719.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist stretching a patient's leg to improve mobility",
     intro: [
       "Parkinson’s disease and other neurological disorders such as multiple sclerosis and neuropathy gradually affect movement, balance and posture.",
@@ -104,7 +104,7 @@ export const SERVICES: Service[] = [
     short: "Knee & Hip Replacement",
     blurb: "Recover safely after total knee or hip replacement: bend, straighten, strengthen and walk again, without travelling.",
     icon: "joint",
-    image: "/images/post-surgery-crutches-home.jpg",
+    image: "https://images.pexels.com/photos/20860607/pexels-photo-20860607.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Patient on crutches recovering at home with a physiotherapist",
     popular: true,
     intro: [
@@ -124,7 +124,7 @@ export const SERVICES: Service[] = [
     short: "Fractures & Stiffness",
     blurb: "Get movement and strength back after a fracture, plaster cast or fixation surgery, with treatment at home.",
     icon: "bone",
-    image: "/images/leg-mobility-stretch.jpg",
+    image: "https://images.pexels.com/photos/29372734/pexels-photo-29372734.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist working on leg mobility after a fracture",
     intro: [
       "After a fracture is immobilised in a cast or fixed with surgery, the joints around it are often stiff and the muscles weak when the cast comes off.",
@@ -143,7 +143,7 @@ export const SERVICES: Service[] = [
     short: "Post-ICU Recovery",
     blurb: "Regain strength, stamina and independence at home after a long hospital or ICU stay.",
     icon: "pulse",
-    image: "/images/home-visit-exercise.jpg",
+    image: "https://images.pexels.com/photos/29372730/pexels-photo-29372730.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist helping a recovering patient exercise at home",
     intro: [
       "After a stay in ICU or a long hospital admission, many patients come home much weaker than before, tire easily and struggle with simple tasks.",
@@ -162,7 +162,7 @@ export const SERVICES: Service[] = [
     short: "Back, Neck & Sciatica",
     blurb: "Fast relief at home when back pain, neck pain or sciatica flares up and travelling is too painful.",
     icon: "spine",
-    image: "/images/neck-assessment.jpg",
+    image: "https://images.pexels.com/photos/20860606/pexels-photo-20860606.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist assessing a patient's neck and shoulders",
     popular: true,
     intro: [
@@ -182,7 +182,7 @@ export const SERVICES: Service[] = [
     short: "Arthritis & Fall Prevention",
     blurb: "Ease arthritis pain and help elderly patients stay steady, strong and independent at home.",
     icon: "cane",
-    image: "/images/home-visit-exercise.jpg",
+    image: "https://images.pexels.com/photos/33080777/pexels-photo-33080777.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Elderly patient doing strength exercises with a physiotherapist",
     intro: [
       "Osteoarthritis causes painful, stiff joints, most often the knees and hips. Combined with weakness and poor balance in older age, it greatly raises the risk of falls.",
@@ -201,7 +201,7 @@ export const SERVICES: Service[] = [
     short: "Frozen Shoulder",
     blurb: "Loosen a frozen shoulder or stiff joint and get back full, comfortable movement with treatment at home.",
     icon: "joint",
-    image: "/images/neck-assessment.jpg",
+    image: "https://images.pexels.com/photos/6076134/pexels-photo-6076134.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist assessing shoulder movement",
     intro: [
       "Frozen shoulder (adhesive capsulitis) makes the shoulder painful and very stiff, often for months. It is more common in people with diabetes.",
@@ -220,7 +220,7 @@ export const SERVICES: Service[] = [
     short: "Bell’s Palsy",
     blurb: "Facial exercises and stimulation at home to help the face recover after Bell’s palsy.",
     icon: "face",
-    image: "/images/neck-assessment.jpg",
+    image: "https://images.pexels.com/photos/20860599/pexels-photo-20860599.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist assessing a patient's face and neck",
     intro: [
       "Bell’s palsy causes sudden weakness of the muscles on one side of the face, affecting smiling, closing the eye and eating.",
@@ -239,7 +239,7 @@ export const SERVICES: Service[] = [
     short: "Chest Physiotherapy",
     blurb: "Chest physiotherapy at home to clear the lungs, ease breathlessness and build stamina with COPD or after pneumonia.",
     icon: "lungs",
-    image: "/images/back-therapy-session.jpg",
+    image: "https://images.pexels.com/photos/5793653/pexels-photo-5793653.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist performing chest physiotherapy on a patient's back",
     intro: [
       "COPD, chronic bronchitis and recovery from pneumonia often leave patients breathless, with mucus that is hard to clear.",
@@ -258,7 +258,7 @@ export const SERVICES: Service[] = [
     short: "Cerebral Palsy & Milestones",
     blurb: "Play-based therapy at home for children with cerebral palsy or delayed sitting, crawling and walking.",
     icon: "child",
-    image: "/images/pediatric-leg-therapy.jpg",
+    image: "https://images.pexels.com/photos/4506163/pexels-photo-4506163.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist giving gentle leg therapy to a child",
     intro: [
       "Children with cerebral palsy or delayed milestones need regular, playful therapy to develop head control, sitting, crawling, standing and walking.",
@@ -277,7 +277,7 @@ export const SERVICES: Service[] = [
     short: "Amputation Rehab",
     blurb: "Prepare for a prosthesis and learn to walk with it confidently, with rehabilitation at home.",
     icon: "scalpel",
-    image: "/images/post-surgery-crutches-home.jpg",
+    image: "https://images.pexels.com/photos/6111586/pexels-photo-6111586.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Patient walking with support during rehabilitation at home",
     intro: [
       "After an amputation, rehabilitation prepares the stump and the body for a prosthesis, then teaches the patient to use it safely.",
@@ -296,7 +296,7 @@ export const SERVICES: Service[] = [
     short: "Palliative & Cancer Care",
     blurb: "Gentle physiotherapy at home to keep patients with cancer or serious illness comfortable and as mobile as possible.",
     icon: "heart",
-    image: "/images/home-visit-exercise.jpg",
+    image: "https://images.pexels.com/photos/12085616/pexels-photo-12085616.jpeg?auto=compress&cs=tinysrgb&w=1600",
     imageAlt: "Physiotherapist supporting a patient gently at home",
     intro: [
       "For patients living with cancer or a serious illness, physiotherapy focuses on comfort, dignity and keeping as much independence as possible.",

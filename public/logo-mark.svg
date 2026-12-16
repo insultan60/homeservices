@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="hp-b" x1="20" y1="4" x2="40" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0aa5e6"/><stop offset="1" stop-color="#06456b"/></linearGradient><linearGradient id="hp-t" x1="30" y1="20" x2="58" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#01edc9"/><stop offset="1" stop-color="#0a9c8c"/></linearGradient></defs>
-<path d="M41 4.6A28 28 0 0 0 20 59.5" fill="none" stroke="url(#hp-b)" stroke-width="2.6" stroke-linecap="round"/>
-<circle cx="40" cy="11" r="4.6" fill="url(#hp-b)"/>
-<path d="M43 18.5C34 18 25 21 18.5 28.5 27 24 34 22.5 39 23 33 29 31 35 33.5 41 36 47 32 53 27 60 37 54 41 46 38.5 39 36.5 33 38.5 26 43 18.5Z" fill="url(#hp-b)"/>
-<g fill="url(#hp-t)"><path d="M30 57.5C45 59.5 57 51 57 37.5 57 31 55.5 26 53.5 22.5 51.5 28 50.5 33 47 37.5 44 41.5 40 44 36 45.5 37 50 34.5 54.5 30 57.5Z"/><path d="M50.6 31.4 50.5 17.5C50.5 16 52.3 16 52.4 17.5L53.3 27.5Z"/><path d="M47.6 34.2 46.8 21C46.7 19.6 48.5 19.5 48.7 21L50 30.5Z"/></g>
-<g fill="#0aa5e6"><circle cx="31" cy="20.5" r="1.5"/><circle cx="27" cy="25.5" r="1.7"/><circle cx="24" cy="31" r="1.8"/><circle cx="22.4" cy="37" r="1.8"/><circle cx="22" cy="43" r="1.7"/><circle cx="22.6" cy="49" r="1.5"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="hp-p" x1="10" y1="60" x2="58" y2="8" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5b1660"/><stop offset="1" stop-color="#9b2f8f"/></linearGradient><linearGradient id="hp-t" x1="8" y1="50" x2="44" y2="4" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0f8f86"/><stop offset="1" stop-color="#2cc3b3"/></linearGradient></defs>
+<path d="M44.5 7.6A27 27 0 0 0 9.4 46.6" fill="none" stroke="url(#hp-t)" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M16.8 54.2A27 27 0 0 0 56.4 20.6" fill="none" stroke="url(#hp-p)" stroke-width="4.2" stroke-linecap="round"/>
+<circle cx="40.5" cy="14.2" r="4.4" fill="url(#hp-p)"/>
+<path d="M53.5 6.5C50 12 45 18.5 38.6 21.4 33.8 23.6 28.6 23.2 24 22.2 28.4 25.4 32.6 26.6 35.6 27.8 33 32.4 31.6 37 33 41.6 35.6 39.2 39.4 35 41.6 30.4 44.6 24.4 49.4 16 53.5 6.5Z" fill="url(#hp-p)"/>
+<g fill="url(#hp-t)"><circle cx="31.2" cy="31.6" r="2.3"/><circle cx="29.6" cy="37" r="2.2"/><circle cx="28.6" cy="42.2" r="2"/><circle cx="28.4" cy="47.2" r="1.8"/><circle cx="28.8" cy="51.8" r="1.6"/><circle cx="29.6" cy="56" r="1.3"/></g></svg>

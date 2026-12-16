@@ -123,7 +123,7 @@ export default function Home() {
         <div className="overflow-hidden rounded-3xl bg-navy-900">
           <div className="grid lg:grid-cols-2">
             <div data-reveal="left" className="relative min-h-72 overflow-hidden lg:min-h-full">
-              <Image src="/images/home-visit-exercise.jpg" alt="Physiotherapist guiding an elderly patient through strength exercises at home" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+              <Image src="https://images.pexels.com/photos/6111585/pexels-photo-6111585.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Physiotherapist guiding an elderly patient through strength exercises at home" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
               <span className="absolute left-5 top-5 rounded-full bg-turq px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-navy-950">Home visits 24/7</span>
             </div>
             <div data-reveal="right" className="px-6 py-14 sm:px-12 lg:py-20">
@@ -191,7 +191,7 @@ export default function Home() {
         <Container className="grid items-center gap-12 lg:grid-cols-2">
           <div data-reveal="left" className="relative">
             <div className="relative aspect-4/3 overflow-hidden rounded-3xl shadow-xl">
-              <Image src="/images/neck-assessment.jpg" alt="Physiotherapist assessing a patient's neck and shoulders" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+              <Image src="https://images.pexels.com/photos/20860596/pexels-photo-20860596.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Physiotherapist assessing a patient's neck and shoulders" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
             </div>
             <div className="absolute -bottom-6 right-4 rounded-2xl bg-white p-5 shadow-xl ring-1 ring-navy-100 sm:right-8">
               <p className="font-heading text-3xl font-extrabold text-brand">{SITE.years}+</p>
@@ -287,10 +287,10 @@ export default function Home() {
           </div>
           <div data-reveal="right" className="grid grid-cols-2 gap-4">
             <div className="relative col-span-2 aspect-video overflow-hidden rounded-3xl shadow-xl">
-              <Image src="/images/neuro-rehab-walking-support.jpg" alt="Physiotherapist helping a patient stand at home" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+              <Image src="https://images.pexels.com/photos/20860594/pexels-photo-20860594.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Physiotherapist helping a patient stand at home" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
             </div>
             <div className="relative aspect-square overflow-hidden rounded-3xl shadow-lg">
-              <Image src="/images/leg-mobility-stretch.jpg" alt="Physiotherapist stretching a patient's leg" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" />
+              <Image src="https://images.pexels.com/photos/20860609/pexels-photo-20860609.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Physiotherapist stretching a patient's leg" fill sizes="(min-width: 1024px) 25vw, 50vw" className="object-cover" />
             </div>
             <div className="flex flex-col justify-center rounded-3xl bg-linear-to-br from-brand to-turq-dark p-6 text-white shadow-lg">
               <p className="font-heading text-4xl font-extrabold">24/7</p>

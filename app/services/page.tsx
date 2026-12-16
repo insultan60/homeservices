@@ -15,7 +15,7 @@ export default function ServicesPage() {
       <PageHero
         eyebrow="Our Services"
         title="15 conditions we treat at home"
-        image="/images/leg-mobility-stretch.jpg"
+        image="https://images.pexels.com/photos/11581442/pexels-photo-11581442.jpeg?auto=compress&cs=tinysrgb&w=1600"
         crumbs={[{ label: "Services" }]}
         intro={<p>A certified physiotherapist comes to your home with the equipment needed, anywhere in {SITE.cities}, 24/7. Choose a condition to see how we help.</p>}
       >

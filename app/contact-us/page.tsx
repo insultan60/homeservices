@@ -21,7 +21,7 @@ export default function Contact() {
       <PageHero
         eyebrow="Contact"
         title="Book a home visit"
-        image="/images/post-surgery-crutches-home.jpg"
+        image="https://images.pexels.com/photos/5473177/pexels-photo-5473177.jpeg?auto=compress&cs=tinysrgb&w=1600"
         crumbs={[{ label: "Contact" }]}
         intro={<p>Call, WhatsApp or send the form with your area. We confirm a time and send a certified physiotherapist to your home, day or night. Clinic visits are available too.</p>}
       />

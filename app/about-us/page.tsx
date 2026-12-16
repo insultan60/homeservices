@@ -40,7 +40,7 @@ export default function About() {
       <PageHero
         eyebrow="About Us"
         title="Physiotherapy you can trust, in the comfort of home"
-        image="/images/neuro-rehab-walking-support.jpg"
+        image="https://images.pexels.com/photos/20860613/pexels-photo-20860613.jpeg?auto=compress&cs=tinysrgb&w=1600"
         crumbs={[{ label: "About" }]}
         intro={<p>{welcome[0]}</p>}
       >
@@ -62,7 +62,7 @@ export default function About() {
             </div>
           </div>
           <div data-reveal="right" className="relative aspect-4/3 overflow-hidden rounded-3xl shadow-xl">
-            <Image src="/images/home-visit-exercise.jpg" alt="Physiotherapist exercising with a patient at home" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+            <Image src="https://images.pexels.com/photos/20860621/pexels-photo-20860621.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Physiotherapist exercising with a patient at home" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
           </div>
         </Container>
       </section>
